@@ -1,4 +1,4 @@
-echo "# RentApp3
+# RentApp3
 
 A mobile rent management app built with React Native and Node.js.
 
@@ -15,11 +15,7 @@ A mobile rent management app built with React Native and Node.js.
 
 ## Setup
 1. Clone the repo
-2. Run \`npm install\` in both root and \`rentapp-backend\` folders
-3. Add your Anthropic API key to \`rentapp-backend/.env\`
-4. Run \`node server.js\` in \`rentapp-backend\`
-5. Run \`npx expo start\` in root folder" > README.md
-
-git add README.md
-git commit -m "add README"
-git push
+2. Run `npm install` in both root and `rentapp-backend` folders
+3. Add your Anthropic API key to `rentapp-backend/.env`
+4. Run `node server.js` in `rentapp-backend`
+5. Run `npx expo start` in root folder
